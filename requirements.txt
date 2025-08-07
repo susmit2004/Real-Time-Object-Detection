@@ -1,0 +1,8 @@
+
+
+# To install the required libraries, run the following commands:
+
+pip install ultralytics
+pip install opencv-python
+
+            
